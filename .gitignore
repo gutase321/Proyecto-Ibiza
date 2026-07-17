@@ -1,0 +1,12 @@
+include/secrets/Credentials.h
+.pio/
+.vscode/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
